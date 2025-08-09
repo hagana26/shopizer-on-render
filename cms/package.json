@@ -1,0 +1,14 @@
+{
+  "name": "cms",
+  "version": "1.0.0",
+  "description": "Simple ecommerce CMS server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node server.js & sleep 1 && kill $!"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
